@@ -1,0 +1,9 @@
+Password for user bandit1: 6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR
+
+Bandit level 1->2: password found in file "~/-" is PK8fYLZg2hnHSz83plBL1iEPKdD3QToB Is it for bandit2 user?
+
+Bandit level 2->3 password for bandit3 is 7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME
+
+Bandit level 3->4 password for bandit4 is xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq
+
+Bandit level 4->5 password for bandit5 is 6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG found in "~/inhere/-file07"
