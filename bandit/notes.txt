@@ -7,3 +7,13 @@ Bandit level 2->3 password for bandit3 is 7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME
 Bandit level 3->4 password for bandit4 is xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq
 
 Bandit level 4->5 password for bandit5 is 6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG found in "~/inhere/-file07"
+
+Bandit level 5->6 password found for bandit6 is pXa26xhMWaC2SvDotA4r9EgZkulOeSBW. To find a file with 1033 bytes size, looking under all directories, I used the command `find . -type f -size 1033c` where c indicates a size in bytes.
+
+Bandit level 6->7 password is in a file with the following properites: owned by user bandit7, owned by group bandit6, 33 bytes in size
+I used the find -user and -group params to find it. Any std error redirected to remove permissions denied messages.
+find / -user bandit7 -group bandit6 2>/dev/null
+/var/lib/dpkg/info/bandit7.password
+cat $(find / -user bandit7 -group bandit6 2>/dev/null)
+Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3
+Password for bandit7: Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3
